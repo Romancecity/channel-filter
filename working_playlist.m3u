@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
-# Automated Filtered IPTV Playlist - Last Updated: 2026-12-24 21:44:07 UTC
-# Working Channels: 1104 / Total Checked: 1556
+# Automated Filtered IPTV Playlist - Last Updated: 2026-12-24 22:45:13 UTC
+# Working Channels: 1151 / Total Checked: 1556
 
 #EXTINF:-1 tvg-id="Combined_M3U_0_aHR0cHM6" tvg-name="IreenTV Promo" tvg-logo="https://i.ibb.co.com/XkDv6gpS/ireenTV.png" group-title="Bangla",IreenTV Promo
 https://ireentvlive.pages.dev/promo/master.m3u8
@@ -109,6 +109,9 @@ http://103.135.253.32:8080/Channel-1/index.m3u8
 
 #EXTINF:-1 tvg-id="Combined_M3U_55_aHR0cDov" tvg-name="Channel 1" tvg-logo="https://i.postimg.cc/QdKhx6tn/20260918-110445.png" group-title="Bangla",Channel 1
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Combined_M3U_57_aHR0cHM6" tvg-name="Channel 16" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/channel-16.webp" group-title="Bangla Music",Channel 16
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Combined_M3U_62_aHR0cHM6" tvg-name="Channel 24 HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735556516924.png" group-title="Bangla",Channel 24 HD
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=87
@@ -581,6 +584,12 @@ https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8
 #EXTINF:-1 tvg-id="Combined_M3U_272_aHR0cHM6" tvg-name="kolkata TV" tvg-logo="https://s3.aynaott.com/storage/c355110e9cbebd89649a95f0f0fd77da" group-title="Bangla",kolkata TV
 https://tvsen6.aynaott.com/kolkatatv/index.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_274_aHR0cHM6" tvg-name="R Plus Gold" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/RPlus_Gold_logo_%282013%29.png" group-title="Bangla",R Plus Gold
+https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="Combined_M3U_275_aHR0cHM6" tvg-name="R Plus News" tvg-logo="https://rplus.in/wp-content/uploads/2025/06/RPLUS_NEWS.png" group-title="Bangla",R Plus News
+https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
+
 #EXTINF:-1 tvg-id="Combined_M3U_277_aHR0cHM6" tvg-name="Rongeen TV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxW1Tk5YcPMJtI5hh47SGGuJnQWY9YwkYZS9vOt_dJtQ5lRsS1vXarCGc6ixKgdEBAp2Y-K8xJyVSdiv3D62oWv_E5An9kHP_wSawaYiflPVttCjb8BW8ayfJV0JfR-TzcMD75P5hsyNzYGmHe6BK2KvXABCLMtYBANLhYQ8RUyZVXTNQHqggCb42qYg/s1080/1000023429.png" group-title="Bangla",Rongeen TV
 https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 
@@ -871,6 +880,9 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/in
 
 #EXTINF:-1 tvg-id="Combined_M3U_414_aHR0cHM6" tvg-name="India TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/10/India_TV_Orange.jpg" group-title="Hindi",India TV
 https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
+
+#EXTINF:-1 tvg-id="Combined_M3U_415_aHR0cDov" tvg-name="MBC BOLLYWOOD" tvg-logo="https://i.ibb.co.com/KcCFP6yY/hhh.webp" group-title="Hindi",MBC BOLLYWOOD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=368892&extension=ts&play_token=ioNXN5m4B2
 
 #EXTINF:-1 tvg-id="Combined_M3U_416_aHR0cHM6" tvg-name="MBC BOLLYWOOD" tvg-logo="https://i.ibb.co.com/KcCFP6yY/hhh.webp" group-title="Hindi",MBC BOLLYWOOD
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
@@ -1433,6 +1445,9 @@ https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-id="Combined_M3U_683_aHR0cHM6" tvg-name="Zoom Music" tvg-logo="https://i.pinimg.com/originals/45/7e/3a/457e3aaf075e58defea4d9455fd79004.jpg" group-title="Music",Zoom Music
 https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_684_aHR0cDov" tvg-name="BE MOVIES PREMIER 1 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11506.jpg?47971" group-title="Movies",BE MOVIES PREMIER 1 HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=369003&extension=ts&play_token=bquQvqqeUv
+
 #EXTINF:-1 tvg-id="Combined_M3U_685_aHR0cDov" tvg-name="BE MOVIES PREMIER 1 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11506.jpg?47971" group-title="Movies",BE MOVIES PREMIER 1 HD
 http://ntr.paixif.com/live/3IZXQ6YC25/Z847VZAF/12761.ts
 
@@ -1454,6 +1469,18 @@ http://sa.xurvani.cfd:80/564500400/3839746022/35030
 #EXTINF:-1 tvg-id="Combined_M3U_693_aHR0cDov" tvg-name="BE MOVIES ACTION 2 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/531.png?66704" group-title="Movies",BE MOVIES ACTION 2 HD
 http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/71222
 
+#EXTINF:-1 tvg-id="Combined_M3U_694_aHR0cDov" tvg-name="SK CINEMA PREMIER HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/SKYCINEMAHD.png" group-title="Movies",SK CINEMA PREMIER HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=823805&extension=ts&play_token=aLfTF5Xt1i
+
+#EXTINF:-1 tvg-id="Combined_M3U_696_aHR0cDov" tvg-name="SK CINEMA ACTION HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/SKYCINEMAHD.png" group-title="Movies",SK CINEMA ACTION HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=823803&extension=ts&play_token=0ZjVQEZCQS
+
+#EXTINF:-1 tvg-id="Combined_M3U_698_aHR0cDov" tvg-name="SK CINEMA THRILLER HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/SKYCINEMATHRILLER.png" group-title="Movies",SK CINEMA THRILLER HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=823802&extension=ts&play_token=NQvT0RYOmN
+
+#EXTINF:-1 tvg-id="Combined_M3U_700_aHR0cDov" tvg-name="SK ATLANTIC HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/SKYATLANTIC.png" group-title="Movies",SK ATLANTIC HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=823793&extension=ts&play_token=HMQUSNRCan
+
 #EXTINF:-1 tvg-id="Combined_M3U_702_aHR0cHM6" tvg-name="Best Action Movies" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/BST-1737589548317.jpg" group-title="Movies",Best Action Movies
 https://streams2.sofast.tv/ptnr-Khabriya/title-BEST_ACTION_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/46d81239-7803-45e2-9341-99ca0226fb62/manifest.m3u8
 
@@ -1474,9 +1501,6 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 
 #EXTINF:-1 tvg-id="Combined_M3U_709_aHR0cHM6" tvg-name="MOVIES NOW" tvg-logo="https://i.ibb.co.com/RT7Y4FKF/MOVIES-NOW.png" group-title="Movies",MOVIES NOW
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373328.m3u8
-
-#EXTINF:-1 tvg-id="Combined_M3U_710_aHR0cDov" tvg-name="MOVIES NOW" tvg-logo="https://i.ibb.co.com/RT7Y4FKF/MOVIES-NOW.png" group-title="Movies",MOVIES NOW
-http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/152387.ts
 
 #EXTINF:-1 tvg-id="Combined_M3U_711_aHR0cDov" tvg-name="MOVIES NOW" tvg-logo="https://i.ibb.co.com/RT7Y4FKF/MOVIES-NOW.png" group-title="Movies",MOVIES NOW
 http://tv.cloudcdn.me:80/live.ts?channelId=162&uid=10016&deviceMac=00:1A:79:20:6F:F3
@@ -1535,9 +1559,6 @@ http://bosstv.click:8080/live/18012689/77561563/92704.ts
 #EXTINF:-1 tvg-id="Combined_M3U_736_aHR0cHM6" tvg-name="CRICBUZZ HD" tvg-logo="https://images.seeklogo.com/logo-png/42/1/cricbuzz-logo-png_seeklogo-429413.png" group-title="SPORTS",CRICBUZZ HD
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=26034
 
-#EXTINF:-1 tvg-id="Combined_M3U_737_aHR0cDov" tvg-name="CRICBUZZ HD" tvg-logo="https://images.seeklogo.com/logo-png/42/1/cricbuzz-logo-png_seeklogo-429413.png" group-title="SPORTS",CRICBUZZ HD
-http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts
-
 #EXTINF:-1 tvg-id="Combined_M3U_739_aHR0cHM6" tvg-name="CRICBUZZ HD" tvg-logo="https://images.seeklogo.com/logo-png/42/1/cricbuzz-logo-png_seeklogo-429413.png" group-title="SPORTS",CRICBUZZ HD
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=33317
 
@@ -1579,9 +1600,6 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 
 #EXTINF:-1 tvg-id="Combined_M3U_757_aHR0cDov" tvg-name="Ten Sports HD" tvg-logo="https://i.postimg.cc/Gp0rBkTj/20260918-111219.png" group-title="SPORTS",Ten Sports HD
 http://tv.cloudcdn.me:80/live.ts?channelId=301&uid=10016&deviceMac=00:1A:79:20:6F:F3
-
-#EXTINF:-1 tvg-id="Combined_M3U_758_aHR0cDov" tvg-name="Ten Sports HD" tvg-logo="https://i.postimg.cc/Gp0rBkTj/20260918-111219.png" group-title="SPORTS",Ten Sports HD
-http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98.ts
 
 #EXTINF:-1 tvg-id="Combined_M3U_760_aHR0cHM6" tvg-name="Маtch 1 HD" tvg-logo="https://i.ibb.co.com/zTttGxq7/20240608022814012865-94.png" group-title="SPORTS",Маtch 1 HD
 https://tinyurl.com/4tfv9tup/222/index.m3u8
@@ -1688,6 +1706,9 @@ http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31856/index.m3u8?wmsAuthSign=c2
 #EXTINF:-1 tvg-id="Combined_M3U_798_aHR0cHM6" tvg-name="M+ LaLiga HD" tvg-logo="https://i.ibb.co.com/7dd0RGhB/images-1.png" group-title="SPORTS",M+ LaLiga HD
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/LALIGA/587357.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_799_aHR0cDov" tvg-name="M+ LaLiga HD" tvg-logo="https://i.ibb.co.com/7dd0RGhB/images-1.png" group-title="SPORTS",M+ LaLiga HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=827985&extension=ts&play_token=v9pWIQWN3F
+
 #EXTINF:-1 tvg-id="Combined_M3U_800_aHR0cHM6" tvg-name="M+ LaLiga HD" tvg-logo="https://i.ibb.co.com/7dd0RGhB/images-1.png" group-title="SPORTS",M+ LaLiga HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/M%2B_LA_LIGA_FHD.m3u8
 
@@ -1715,6 +1736,27 @@ http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31853/index.m3u8?wmsAuthSign=c2
 #EXTINF:-1 tvg-id="Combined_M3U_808_aHR0cDov" tvg-name="M+ LaLiga HD" tvg-logo="https://i.ibb.co.com/7dd0RGhB/images-1.png" group-title="SPORTS",M+ LaLiga HD
 http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53916
 
+#EXTINF:-1 tvg-id="Combined_M3U_809_aHR0cDov" tvg-name="Premiere Sports 1 UK" tvg-logo="https://i.ibb.co.com/5hh3rwvd/p1.png" group-title="SPORTS",Premiere Sports 1 UK
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=1312717&extension=ts&play_token=0fEKGkRSvS
+
+#EXTINF:-1 tvg-id="Combined_M3U_811_aHR0cDov" tvg-name="Premiere Sports 1 UK" tvg-logo="https://i.ibb.co.com/5hh3rwvd/p1.png" group-title="SPORTS",Premiere Sports 1 UK
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=827990&extension=ts&play_token=Yup6cF8vS3
+
+#EXTINF:-1 tvg-id="Combined_M3U_812_aHR0cDov" tvg-name="Premiere Sports 1 UK" tvg-logo="https://i.ibb.co.com/5hh3rwvd/p1.png" group-title="SPORTS",Premiere Sports 1 UK
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=1312723&extension=ts&play_token=n4DnHwiHkw
+
+#EXTINF:-1 tvg-id="Combined_M3U_813_aHR0cDov" tvg-name="Premiere Sports 2 UK" tvg-logo="https://i.ibb.co.com/jPvtFBtF/p2.png" group-title="SPORTS",Premiere Sports 2 UK
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=1312718&extension=ts&play_token=oJocMOjGTj
+
+#EXTINF:-1 tvg-id="Combined_M3U_815_aHR0cDov" tvg-name="Premiere Sports 2 UK" tvg-logo="https://i.ibb.co.com/jPvtFBtF/p2.png" group-title="SPORTS",Premiere Sports 2 UK
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=827989&extension=ts&play_token=aAiukZPsK3
+
+#EXTINF:-1 tvg-id="Combined_M3U_816_aHR0cDov" tvg-name="Premiere Sports 2 UK" tvg-logo="https://i.ibb.co.com/jPvtFBtF/p2.png" group-title="SPORTS",Premiere Sports 2 UK
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=1312724&extension=ts&play_token=qWoefqkJ7J
+
+#EXTINF:-1 tvg-id="Combined_M3U_817_aHR0cDov" tvg-name="LaLiga TV Hypermotion HD 🇪🇸" tvg-logo="https://i.ibb.co.com/fzbfbtGB/La-Liga-TV-Hypermotion.png" group-title="Sports",LaLiga TV Hypermotion HD 🇪🇸
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=587349&extension=ts&play_token=HSGJBjVRaa
+
 #EXTINF:-1 tvg-id="Combined_M3U_818_aHR0cHM6" tvg-name="LaLiga TV Hypermotion HD 🇪🇸" tvg-logo="https://i.ibb.co.com/fzbfbtGB/La-Liga-TV-Hypermotion.png" group-title="Sports",LaLiga TV Hypermotion HD 🇪🇸
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/LALIGA/587349.m3u8
 
@@ -1729,6 +1771,12 @@ https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dx
 
 #EXTINF:-1 tvg-id="Combined_M3U_822_aHR0cDov" tvg-name="SKY SPORTS PREMIER LEAGUE HD" tvg-logo="https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg" group-title="SPORTS",SKY SPORTS PREMIER LEAGUE HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1104860
+
+#EXTINF:-1 tvg-id="Combined_M3U_823_aHR0cDov" tvg-name="SKY SPORTS PREMIER LEAGUE HD" tvg-logo="https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg" group-title="SPORTS",SKY SPORTS PREMIER LEAGUE HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=394557&extension=ts&play_token=toQrA62Kd5
+
+#EXTINF:-1 tvg-id="Combined_M3U_824_aHR0cDov" tvg-name="SKY SPORTS PREMIER LEAGUE HD" tvg-logo="https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg" group-title="SPORTS",SKY SPORTS PREMIER LEAGUE HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=394557&extension=ts&play_token=Kkd6MiBQgj
 
 #EXTINF:-1 tvg-id="Combined_M3U_825_aHR0cHM6" tvg-name="SKY SPORTS PREMIER LEAGUE HD" tvg-logo="https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg" group-title="SPORTS",SKY SPORTS PREMIER LEAGUE HD
 https://tv.futbol-tv.online/stream/gb/sky-sports-premier-league.ts
@@ -1754,14 +1802,35 @@ http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53986
 #EXTINF:-1 tvg-id="Combined_M3U_832_aHR0cHM6" tvg-name="SKY SPORTS PREMIER LEAGUE HD" tvg-logo="https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg" group-title="SPORTS",SKY SPORTS PREMIER LEAGUE HD
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/SkyPL.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_833_aHR0cDov" tvg-name="SKY SPORTS FOOTBALL FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS FOOTBALL.png" group-title="SPORTS",SKY SPORTS FOOTBALL FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=394555&extension=ts&play_token=gVIcNuZlAo
+
+#EXTINF:-1 tvg-id="Combined_M3U_834_aHR0cDov" tvg-name="SKY SPORTS FOOTBALL FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS FOOTBALL.png" group-title="SPORTS",SKY SPORTS FOOTBALL FHD
+http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1104858
+
+#EXTINF:-1 tvg-id="Combined_M3U_836_aHR0cDov" tvg-name="SKY SPORTS FOOTBALL FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS FOOTBALL.png" group-title="SPORTS",SKY SPORTS FOOTBALL FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=394555&extension=ts&play_token=CHMw0ycIEG
+
+#EXTINF:-1 tvg-id="Combined_M3U_837_aHR0cDov" tvg-name="SKY SPORTS MAIN EVENT FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MAIN EVENT.png" group-title="SPORTS",SKY SPORTS MAIN EVENT FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=394553&extension=ts&play_token=GhdAL8TSPa
+
+#EXTINF:-1 tvg-id="Combined_M3U_838_aHR0cDov" tvg-name="SKY SPORTS MAIN EVENT FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MAIN EVENT.png" group-title="SPORTS",SKY SPORTS MAIN EVENT FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=394553&extension=ts&play_token=wJ766nLidL
+
 #EXTINF:-1 tvg-id="Combined_M3U_839_aHR0cDov" tvg-name="SKY SPORTS MAIN EVENT FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MAIN EVENT.png" group-title="SPORTS",SKY SPORTS MAIN EVENT FHD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1104862
 
 #EXTINF:-1 tvg-id="Combined_M3U_842_aHR0cHM6" tvg-name="SKY SPORTS MIX FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MIX.png" group-title="SPORTS",SKY SPORTS MIX FHD
 https://tv.futbol-tv.online/stream/gb/sky-sports-mix.ts
 
+#EXTINF:-1 tvg-id="Combined_M3U_843_aHR0cDov" tvg-name="SKY SPORTS MIX FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MIX.png" group-title="SPORTS",SKY SPORTS MIX FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=394551&extension=ts&play_token=2J7IRGFOnF
+
 #EXTINF:-1 tvg-id="Combined_M3U_844_aHR0cDov" tvg-name="SKY SPORTS MIX FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MIX.png" group-title="SPORTS",SKY SPORTS MIX FHD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1104843
+
+#EXTINF:-1 tvg-id="Combined_M3U_845_aHR0cDov" tvg-name="SKY SPORTS MIX FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MIX.png" group-title="SPORTS",SKY SPORTS MIX FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=394551&extension=ts&play_token=l85z6SAaB7
 
 #EXTINF:-1 tvg-id="Combined_M3U_846_aHR0cHM6" tvg-name="SKY SPORTS MIX FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MIX.png" group-title="SPORTS",SKY SPORTS MIX FHD
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=32489
@@ -1775,11 +1844,17 @@ http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53983
 #EXTINF:-1 tvg-id="Combined_M3U_849_aHR0cHM6" tvg-name="SKY SPORTS MIX FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MIX.png" group-title="SPORTS",SKY SPORTS MIX FHD
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skymix.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_851_aHR0cDov" tvg-name="SKY SPORTS CRICKET FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS CRICKET.png" group-title="SPORTS",SKY SPORTS CRICKET FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=394545&extension=ts&play_token=ifMwJjYuHe
+
 #EXTINF:-1 tvg-id="Combined_M3U_852_aHR0cHM6" tvg-name="SKY SPORTS CRICKET FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS CRICKET.png" group-title="SPORTS",SKY SPORTS CRICKET FHD
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SkySCric.m3u8
 
 #EXTINF:-1 tvg-id="Combined_M3U_853_aHR0cDov" tvg-name="SKY SPORTS CRICKET FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS CRICKET.png" group-title="SPORTS",SKY SPORTS CRICKET FHD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1104856
+
+#EXTINF:-1 tvg-id="Combined_M3U_854_aHR0cDov" tvg-name="SKY SPORTS CRICKET FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS CRICKET.png" group-title="SPORTS",SKY SPORTS CRICKET FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=394545&extension=ts&play_token=dyTQ3khn5h
 
 #EXTINF:-1 tvg-id="Combined_M3U_857_aHR0cHM6" tvg-name="SKY SPORTS CRICKET FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS CRICKET.png" group-title="SPORTS",SKY SPORTS CRICKET FHD
 https://tv.futbol-tv.online/stream/gb/sky-sports-cricket.ts
@@ -1790,11 +1865,23 @@ http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53978
 #EXTINF:-1 tvg-id="Combined_M3U_859_aHR0cHM6" tvg-name="SKY SPORTS CRICKET FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS CRICKET.png" group-title="SPORTS",SKY SPORTS CRICKET FHD
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=281
 
+#EXTINF:-1 tvg-id="Combined_M3U_860_aHR0cDov" tvg-name="BEIN SPORTS 1 FR FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 1.png" group-title="Sports",BEIN SPORTS 1 FR FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=941417&extension=ts&play_token=FOyYpLTrK1
+
+#EXTINF:-1 tvg-id="Combined_M3U_861_aHR0cDov" tvg-name="BEIN SPORTS 1 FR FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 1.png" group-title="Sports",BEIN SPORTS 1 FR FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=941417&extension=ts&play_token=PUC4pWsrWV
+
 #EXTINF:-1 tvg-id="Combined_M3U_862_aHR0cDov" tvg-name="BEIN SPORTS 1 FR FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 1.png" group-title="Sports",BEIN SPORTS 1 FR FHD
 http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941417&extension=ts&play_token=R54zC5rRc7
 
 #EXTINF:-1 tvg-id="Combined_M3U_864_aHR0cDov" tvg-name="BEIN SPORTS 1 FR FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 1.png" group-title="Sports",BEIN SPORTS 1 FR FHD
 http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/6431
+
+#EXTINF:-1 tvg-id="Combined_M3U_865_aHR0cDov" tvg-name="BEIN SPORTS 2 FR FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports",BEIN SPORTS 2 FR FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=941420&extension=ts&play_token=ay6ZOt33WO
+
+#EXTINF:-1 tvg-id="Combined_M3U_866_aHR0cDov" tvg-name="BEIN SPORTS 2 FR FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports",BEIN SPORTS 2 FR FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=941420&extension=ts&play_token=iH196CxcPJ
 
 #EXTINF:-1 tvg-id="Combined_M3U_867_aHR0cDov" tvg-name="BEIN SPORTS 2 FR FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports",BEIN SPORTS 2 FR FHD
 http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941421&extension=ts&play_token=HwaT6DflnF
@@ -1802,11 +1889,23 @@ http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=94142
 #EXTINF:-1 tvg-id="Combined_M3U_869_aHR0cDov" tvg-name="BEIN SPORTS 2 FR FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports",BEIN SPORTS 2 FR FHD
 http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/6430
 
+#EXTINF:-1 tvg-id="Combined_M3U_870_aHR0cDov" tvg-name="BEIN SPORTS 3 FR FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 3.png" group-title="Sports",BEIN SPORTS 3 FR FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=941423&extension=ts&play_token=mP5mhrMKBJ
+
+#EXTINF:-1 tvg-id="Combined_M3U_871_aHR0cDov" tvg-name="BEIN SPORTS 3 FR FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports",BEIN SPORTS 3 FR FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=941423&extension=ts&play_token=L6LhgwRhjp
+
 #EXTINF:-1 tvg-id="Combined_M3U_872_aHR0cDov" tvg-name="BEIN SPORTS 3 FR FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports",BEIN SPORTS 3 FR FHD
 http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941423&extension=ts&play_token=yLkYaD5Nc7
 
 #EXTINF:-1 tvg-id="Combined_M3U_874_aHR0cDov" tvg-name="BEIN SPORTS 3 FR FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports",BEIN SPORTS 3 FR FHD
 http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/6429
+
+#EXTINF:-1 tvg-id="Combined_M3U_875_aHR0cDov" tvg-name="DAZN 1 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 1.png" group-title="SPORTS",DAZN 1 HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959374&extension=ts&play_token=BP8t808ntd
+
+#EXTINF:-1 tvg-id="Combined_M3U_876_aHR0cDov" tvg-name="DAZN 1 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 1.png" group-title="SPORTS",DAZN 1 HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959375&extension=ts&play_token=uNhDq7ekA9
 
 #EXTINF:-1 tvg-id="Combined_M3U_877_aHR0cDov" tvg-name="DAZN 1 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 1.png" group-title="SPORTS",DAZN 1 HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1106034
@@ -1814,11 +1913,32 @@ http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1106034
 #EXTINF:-1 tvg-id="Combined_M3U_878_aHR0cDov" tvg-name="DAZN 1 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 1.png" group-title="SPORTS",DAZN 1 HD
 http://fr.magtr.cc:80/live/3143964631211525/8147257234/274321.ts
 
+#EXTINF:-1 tvg-id="Combined_M3U_879_aHR0cDov" tvg-name="DAZN 2 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 2.png" group-title="SPORTS",DAZN 2 HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959378&extension=ts&play_token=0hpHN3zfZx
+
+#EXTINF:-1 tvg-id="Combined_M3U_880_aHR0cDov" tvg-name="DAZN 2 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 2.png" group-title="SPORTS",DAZN 2 HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959379&extension=ts&play_token=UKWZySsVUJ
+
 #EXTINF:-1 tvg-id="Combined_M3U_881_aHR0cDov" tvg-name="DAZN 2 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 2.png" group-title="SPORTS",DAZN 2 HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1106032
 
 #EXTINF:-1 tvg-id="Combined_M3U_882_aHR0cDov" tvg-name="DAZN 2 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 2.png" group-title="SPORTS",DAZN 2 HD
 http://fr.magtr.cc:80/live/3143964631211525/8147257234/274322.ts
+
+#EXTINF:-1 tvg-id="Combined_M3U_883_aHR0cDov" tvg-name="DAZN 3 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 3.png" group-title="SPORTS",DAZN 3 HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959382&extension=ts&play_token=cb6dtLL1pA
+
+#EXTINF:-1 tvg-id="Combined_M3U_884_aHR0cDov" tvg-name="DAZN 3 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 3.png" group-title="SPORTS",DAZN 3 HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959383&extension=ts&play_token=vlYG6C0vWy
+
+#EXTINF:-1 tvg-id="Combined_M3U_885_aHR0cDov" tvg-name="DAZN 3 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 3.png" group-title="SPORTS",DAZN 3 HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959384&extension=ts&play_token=MzKKd526aG
+
+#EXTINF:-1 tvg-id="Combined_M3U_886_aHR0cDov" tvg-name="DAZN 3 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 3.png" group-title="SPORTS",DAZN 3 HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959385&extension=ts&play_token=NCimfb1geS
+
+#EXTINF:-1 tvg-id="Combined_M3U_887_aHR0cDov" tvg-name="ESPN NL HD" tvg-logo="https://i.ibb.co/d2pY1ks/espn.png" group-title="SPORTS",ESPN NL HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237593&extension=ts&play_token=AQrD33DOwt
 
 #EXTINF:-1 tvg-id="Combined_M3U_889_aHR0cDov" tvg-name="ESPN NL HD" tvg-logo="hhttps://i.ibb.co/d2pY1ks/espn.png" group-title="SPORTS",ESPN NL HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090600
@@ -1826,17 +1946,26 @@ http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090600
 #EXTINF:-1 tvg-id="Combined_M3U_890_aHR0cHM6" tvg-name="ESPN NL HD" tvg-logo="https://i.ibb.co/d2pY1ks/espn.png" group-title="SPORTS",ESPN NL HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_891_aHR0cDov" tvg-name="ESPN 2 NL HD" tvg-logo="https://i.ibb.co/c6q6PRW/espn2.png" group-title="SPORTS",ESPN 2 NL HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237594&extension=ts&play_token=1FUSS5WY8V
+
 #EXTINF:-1 tvg-id="Combined_M3U_893_aHR0cDov" tvg-name="ESPN 2 NL HD" tvg-logo="https://i.ibb.co/c6q6PRW/espn2.png" group-title="SPORTS",ESPN 2 NL HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090599
 
 #EXTINF:-1 tvg-id="Combined_M3U_894_aHR0cHM6" tvg-name="ESPN 2 NL HD" tvg-logo="https://i.ibb.co/c6q6PRW/espn2.png" group-title="SPORTS",ESPN 2 NL HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_2.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_895_aHR0cDov" tvg-name="ESPN 3 NL HD" tvg-logo="https://i.ibb.co/Rpcjgjh/espn3.png" group-title="SPORTS",ESPN 3 NL HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237595&extension=ts&play_token=DWifsvzyol
+
 #EXTINF:-1 tvg-id="Combined_M3U_897_aHR0cDov" tvg-name="ESPN 3 NL HD" tvg-logo="https://i.ibb.co/Rpcjgjh/espn3.png" group-title="SPORTS",ESPN 3 NL HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090598
 
 #EXTINF:-1 tvg-id="Combined_M3U_898_aHR0cHM6" tvg-name="ESPN 3 NL HD" tvg-logo="https://i.ibb.co/Rpcjgjh/espn3.png" group-title="SPORTS",ESPN 3 NL HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_3.m3u8
+
+#EXTINF:-1 tvg-id="Combined_M3U_899_aHR0cDov" tvg-name="ESPN 4 NL HD" tvg-logo="https://i.ibb.co/yqsXqZ5/espn4.png" group-title="SPORTS",ESPN 4 NL HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237596&extension=ts&play_token=GBHRS4zTJ3
 
 #EXTINF:-1 tvg-id="Combined_M3U_902_aHR0cHM6" tvg-name="ESPN 4 NL HD" tvg-logo="https://i.ibb.co/yqsXqZ5/espn4.png" group-title="SPORTS",ESPN 4 NL HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/ESPN_4.m3u8
@@ -1994,6 +2123,9 @@ https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Sony1.m3u8
 #EXTINF:-1 tvg-id="Combined_M3U_979_aHR0cHM6" tvg-name="Sony Ten Sports 1" tvg-logo="https://images.toffeelive.com/images/program/603/logo/240x240/mobile_logo_237244001666780563.png" group-title="Sports",Sony Ten Sports 1
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/Sony_Ten_Sports_1_HD.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_980_aHR0cHM6" tvg-name="Sony Ten Sports 1" tvg-logo="https://images.toffeelive.com/images/program/603/logo/240x240/mobile_logo_237244001666780563.png" group-title="Sports",Sony Ten Sports 1
+https://ranapkz.site/MAXCDN/play.php?id=373200
+
 #EXTINF:-1 tvg-id="Combined_M3U_981_aHR0cHM6" tvg-name="Sony Ten Sports 1" tvg-logo="https://images.toffeelive.com/images/program/603/logo/240x240/mobile_logo_237244001666780563.png" group-title="Sports",Sony Ten Sports 1
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-SonyTen_1.m3u8
 
@@ -2030,11 +2162,11 @@ http://bosstv.click:8080/live/18012689/77561563/93307.ts
 #EXTINF:-1 tvg-id="Combined_M3U_998_aHR0cHM6" tvg-name="Sony Ten Sports 2" tvg-logo="https://images.toffeelive.com/images/program/604/logo/240x240/mobile_logo_093449001666780976.png" group-title="Sports",Sony Ten Sports 2
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-SonyTen_2.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_999_aHR0cHM6" tvg-name="Sony Ten Sports 2" tvg-logo="https://images.toffeelive.com/images/program/604/logo/240x240/mobile_logo_093449001666780976.png" group-title="Sports",Sony Ten Sports 2
+https://ranapkz.site/MAXCDN/play.php?id=373199
+
 #EXTINF:-1 tvg-id="Combined_M3U_1000_aHR0cDov" tvg-name="Sony Ten Sports 2" tvg-logo="https://images.toffeelive.com/images/program/604/logo/240x240/mobile_logo_093449001666780976.png" group-title="Sports",Sony Ten Sports 2
 http://tv.cloudcdn.me:80/live.ts?channelId=290&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
-
-#EXTINF:-1 tvg-id="Combined_M3U_1003_aHR0cDov" tvg-name="Sony Ten Sports 2" tvg-logo="https://images.toffeelive.com/images/program/604/logo/240x240/mobile_logo_093449001666780976.png" group-title="Sports",Sony Ten Sports 2
-http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98862.ts
 
 #EXTINF:-1 tvg-id="Combined_M3U_1005_aHR0cHM6" tvg-name="Sony Ten Sports 2" tvg-logo="https://images.toffeelive.com/images/program/604/logo/240x240/mobile_logo_093449001666780976.png" group-title="Sports",Sony Ten Sports 2
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=290
@@ -2062,9 +2194,6 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 
 #EXTINF:-1 tvg-id="Combined_M3U_1019_aHR0cDov" tvg-name="Sony Ten Sports 3" tvg-logo="https://images.toffeelive.com/images/program/2418/logo/240x240/mobile_logo_992280001666781086.png" group-title="Sports",Sony Ten Sports 3
 http://tv.cloudcdn.me:80/live.ts?channelId=291&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
-
-#EXTINF:-1 tvg-id="Combined_M3U_1021_aHR0cDov" tvg-name="Sony Ten Sports 3" tvg-logo="https://images.toffeelive.com/images/program/2418/logo/240x240/mobile_logo_992280001666781086.png" group-title="Sports",Sony Ten Sports 3
-http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts
 
 #EXTINF:-1 tvg-id="Combined_M3U_1023_aHR0cHM6" tvg-name="Sony Ten Sports 3" tvg-logo="https://images.toffeelive.com/images/program/2418/logo/240x240/mobile_logo_992280001666781086.png" group-title="Sports",Sony Ten Sports 3
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=291
@@ -2114,6 +2243,9 @@ http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=10223&deviceMac=00:1A:79:0
 #EXTINF:-1 tvg-id="Combined_M3U_1047_aHR0cHM6" tvg-name="Sony Ten Sports 5" tvg-logo="https://images.toffeelive.com/images/program/606/logo/240x240/mobile_logo_689539001672145843.png" group-title="Sports",Sony Ten Sports 5
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=105350
 
+#EXTINF:-1 tvg-id="Combined_M3U_1050_aHR0cDov" tvg-name="PTV Sports" tvg-logo="https://i.postimg.cc/1thtZkr7/20260917-182334.png" group-title="Sports",PTV Sports
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=373120&extension=ts&play_token=0Q94g4k7EG
+
 #EXTINF:-1 tvg-id="Combined_M3U_1051_aHR0cHM6" tvg-name="PTV Sports" tvg-logo="https://i.postimg.cc/1thtZkr7/20260917-182334.png" group-title="Sports",PTV Sports
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/PTV_SPORTS_HD.m3u8
 
@@ -2161,6 +2293,9 @@ https://live.incableinternet.com/ptv-sports/master.m3u8
 
 #EXTINF:-1 tvg-id="Combined_M3U_1073_aHR0cDov" tvg-name="PTV Sports" tvg-logo="https://i.postimg.cc/1thtZkr7/20260917-182334.png" group-title="Sports",PTV Sports
 http://103.89.248.130:8082/PTV/index.m3u8
+
+#EXTINF:-1 tvg-id="Combined_M3U_1074_aHR0cDov" tvg-name="A Sports" tvg-logo="https://i.postimg.cc/0Npv7bpg/20260918-111738.png" group-title="Sports",A Sports
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=911321&extension=ts&play_token=QjYbSBpbgq
 
 #EXTINF:-1 tvg-id="Combined_M3U_1075_aHR0cHM6" tvg-name="A Sports" tvg-logo="https://i.postimg.cc/0Npv7bpg/20260918-111738.png" group-title="Sports",A Sports
 https://live.msnetworks.net/a-sports/master.m3u8
@@ -2212,6 +2347,9 @@ https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=272
 
 #EXTINF:-1 tvg-id="Combined_M3U_1099_aHR0cDov" tvg-name="WWE" tvg-logo="https://i.ibb.co.com/fV8CWk3v/WWE-Network-logo.jpg" group-title="Sports",WWE
 http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54904
+
+#EXTINF:-1 tvg-id="Combined_M3U_1100_aHR0cDov" tvg-name="WWE" tvg-logo="https://i.ibb.co.com/fV8CWk3v/WWE-Network-logo.jpg" group-title="Sports",WWE
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=672389&extension=ts&play_token=4isHgXTPXs
 
 #EXTINF:-1 tvg-id="Combined_M3U_1101_aHR0cHM6" tvg-name="WWE" tvg-logo="https://i.ibb.co.com/fV8CWk3v/WWE-Network-logo.jpg" group-title="Sports",WWE
 https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-606605549dbfca002d2ae873/?X-Plex-Token=JnTuLf2Ym8SeKXpi-cXc
@@ -2411,9 +2549,6 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 #EXTINF:-1 tvg-id="Combined_M3U_1180_aHR0cDov" tvg-name="Discovery" tvg-logo="https://i.ibb.co.com/9kkTKjFS/di2.png" group-title="Documentary",Discovery
 http://tv.cloudcdn.me:80/live.ts?channelId=90254&deviceMac=00:1A:79:F2:0F:96
 
-#EXTINF:-1 tvg-id="Combined_M3U_1181_aHR0cDov" tvg-name="Discovery" tvg-logo="https://i.ibb.co.com/9kkTKjFS/di2.png" group-title="Documentary",Discovery
-http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98872.ts
-
 #EXTINF:-1 tvg-id="Combined_M3U_1182_aHR0cHM6" tvg-name="Discovery" tvg-logo="https://i.ibb.co.com/9kkTKjFS/di2.png" group-title="Documentary",Discovery
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=44153
 
@@ -2597,6 +2732,9 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/in
 #EXTINF:-1 tvg-id="Example_M3U_1_65_aHR0cHM6" tvg-name="Enter 10 Bangla" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_fc0d1242765efd4c1494fbfe4ff65c7a_playmist_enter_10_bangla400x400.jpg" group-title="Kolkata",Enter 10 Bangla
 https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Example_M3U_1_68_aHR0cHM6" tvg-name="Sangeet Bangla" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_68b8c3bbc8b629bbc2c00880b4546d74_playmist_sangeet_bangla400x400.jpg" group-title="Kolkata",Sangeet Bangla
+https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
+
 #EXTINF:-1 tvg-id="Example_M3U_1_73_aHR0cHM6" tvg-name="Goldmines" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_f102735d68ece1e00316c6187b9ad340_playmist_goldmines_400x400.jpg" group-title="Indian",Goldmines
 https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
 
@@ -2629,6 +2767,9 @@ https://tvsen6.aynaott.com/foxbusinesszdhhdhd/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_1_85_aHR0cHM6" tvg-name="Fox News" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_8d6efb719d7295f50d5cbb49e3a11a0f_playmist_fox_news400x400.jpg" group-title="News",Fox News
 https://tvsen6.aynaott.com/foxnewszsderh/index.m3u8
+
+#EXTINF:-1 tvg-id="Example_M3U_1_87_aHR0cHM6" tvg-name="News 1 India" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_292f3cc412bf05a14544657749e4a0be_playmist_news_1_india_400x400.jpg" group-title="News",News 1 India
+https://tvsen6.aynaott.com/TaVfw58T/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_1_91_aHR0cHM6" tvg-name="Republic TV Bharat" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c126a1f2ceda33dad15b71f1d3210b44_playmist_republic_tv_bharat_400x400.jpg" group-title="News",Republic TV Bharat
 https://tvsen6.aynaott.com/faGd3tuq/index.m3u8
