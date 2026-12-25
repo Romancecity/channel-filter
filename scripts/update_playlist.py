@@ -27,11 +27,11 @@ JSON_URL = "#"
 
 # Add any additional playlist sources here if needed
 EXTRA_SOURCES = [
-    {"url": "https://raw.githubusercontent.com/iptvorg-bd/Anya/refs/heads/main/ayna_ott.m3u", "type": "m3u", "name": "Example_M3U_1"},
-    {"url": "#", "type": "m3u", "name": "Example_M3U_2"},
-    {"url": "https://raw.githubusercontent.com/iptvorg-bd/iptv_auto/refs/heads/main/playlist.m3u", "type": "m3u", "name": "Example_M3U_3"},
-    {"url": "#", "type": "m3u", "name": "Example_M3U_4"},
-    {"url": "#", "type": "m3u", "name": "Example_M3U_5"},
+    {"url": "#", "type": "m3u", "name": "Example_M3U_1"},
+    {"url": "https://raw.githubusercontent.com/ireenfeni6/IreenTV_HD_Mac2/refs/heads/main/playlist.m3u", "type": "m3u", "name": "Example_M3U_2"},
+    {"url": "https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/playlist.m3u", "type": "m3u", "name": "Example_M3U_3"},
+    {"url": "https://raw.githubusercontent.com/iptvorg-bd/Anya/refs/heads/main/ayna_ott.m3u", "type": "m3u", "name": "Example_M3U_4"},
+    {"url": "https://raw.githubusercontent.com/iptvorg-bd/iptv_auto/refs/heads/main/playlist.m3u", "type": "m3u", "name": "Example_M3U_5"},
     {"url": "#", "type": "m3u", "name": "Example_M3U_6"},
     {"url": "#", "type": "json", "name": "Example_JSON_2"},
     {"url": "#", "type": "json", "name": "Example_JSON_3"},
