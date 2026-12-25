@@ -27,7 +27,7 @@ JSON_URL = "#"
 
 # Add any additional playlist sources here if needed
 EXTRA_SOURCES = [
-    {"url": "#", "type": "m3u", "name": "Example_M3U_1"},
+    {"url": "https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/playlist.m3u", "type": "m3u", "name": "Example_M3U_1"},
     {"url": "https://raw.githubusercontent.com/ireenfeni6/IreenTV_HD_Mac2/refs/heads/main/playlist.m3u", "type": "m3u", "name": "Example_M3U_2"},
     {"url": "https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/playlist.m3u", "type": "m3u", "name": "Example_M3U_3"},
     {"url": "https://raw.githubusercontent.com/iptvorg-bd/Anya/refs/heads/main/ayna_ott.m3u", "type": "m3u", "name": "Example_M3U_4"},
