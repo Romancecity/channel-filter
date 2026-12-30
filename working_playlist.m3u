@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
-# Automated Filtered IPTV Playlist - Last Updated: 2026-12-30 04:44:06 UTC
-# Working Channels: 1483 / Total Checked: 1894
+# Automated Filtered IPTV Playlist - Last Updated: 2026-12-30 05:44:01 UTC
+# Working Channels: 1484 / Total Checked: 1894
 
 #EXTINF:-1 tvg-id="Combined_M3U_0_aHR0cHM6" tvg-name="IreenTV Promo" tvg-logo="https://i.ibb.co.com/XkDv6gpS/ireenTV.png" group-title="Bangla",IreenTV Promo
 https://ireentvlive.pages.dev/promo/master.m3u8
@@ -710,6 +710,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a2
 #EXTINF:-1 tvg-id="Combined_M3U_302_aHR0cDov" tvg-name="MBC BOLLYWOOD" tvg-logo="https://i.ibb.co.com/KcCFP6yY/hhh.webp" group-title="Hindi",MBC BOLLYWOOD
 http://sa.xurvani.cfd:80/564500400/3839746022/123561
 
+#EXTINF:-1 tvg-id="Combined_M3U_304_aHR0cHM6" tvg-name="MBC BOLLYWOOD" tvg-logo="https://i.ibb.co.com/KcCFP6yY/hhh.webp" group-title="Hindi",MBC BOLLYWOOD
+https://ts-tv-2.pages.dev/api/channel/darktv_484/live.m3u8
+
 #EXTINF:-1 tvg-id="Combined_M3U_306_aHR0cHM6" tvg-name="MINIPLEX HD" tvg-logo="https://go4.pw/ASIA/INDIA/miniplex-1.png" group-title="Movies",MINIPLEX HD
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373023.m3u8
 
@@ -1235,6 +1238,9 @@ https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-id="Combined_M3U_553_aHR0cHM6" tvg-name="Zoom Music" tvg-logo="https://i.pinimg.com/originals/45/7e/3a/457e3aaf075e58defea4d9455fd79004.jpg" group-title="Music",Zoom Music
 https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_554_aHR0cDov" tvg-name="BEIN MOVIES PREMIER 1 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11506.jpg?47971" group-title="Movies",BEIN MOVIES PREMIER 1 HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=369003&extension=ts&play_token=bquQvqqeUv
+
 #EXTINF:-1 tvg-id="Combined_M3U_555_aHR0cDov" tvg-name="BEIN MOVIES PREMIER 1 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11506.jpg?47971" group-title="Movies",BEIN MOVIES PREMIER 1 HD
 http://ntr.paixif.com/live/3IZXQ6YC25/Z847VZAF/12761.ts
 
@@ -1246,6 +1252,9 @@ http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/71221
 
 #EXTINF:-1 tvg-id="Combined_M3U_559_aHR0cDov" tvg-name="BEIN MOVIES ACTION 2 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/531.png?66704" group-title="Movies",BEIN MOVIES ACTION 2 HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=369002&extension=ts&play_token=Wfvf6xYi4M
+
+#EXTINF:-1 tvg-id="Combined_M3U_560_aHR0cDov" tvg-name="BEIN MOVIES ACTION 2 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/531.png?66704" group-title="Movies",BEIN MOVIES ACTION 2 HD
+http://ntr.paixif.com/live/3IZXQ6YC25/Z847VZAF/12760.ts
 
 #EXTINF:-1 tvg-id="Combined_M3U_562_aHR0cDov" tvg-name="BEIN MOVIES ACTION 2 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/531.png?66704" group-title="Movies",BEIN MOVIES ACTION 2 HD
 http://sa.xurvani.cfd:80/564500400/3839746022/35030
@@ -2068,9 +2077,6 @@ http://tv.cloudcdn.me:80/live.ts?channelId=272&uid=10016&deviceMac=00:1A:79:20:6
 
 #EXTINF:-1 tvg-id="Combined_M3U_969_aHR0cHM6" tvg-name="EUROSPORTS HD" tvg-logo="https://assets-prod.services.toffeelive.com/Uy6Q-JQBv9knK3AHcDUQ/posters/01709bcd-6d53-4710-a64f-bc49cecf1d61.webp" group-title="SPORTS",EUROSPORTS HD
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=272
-
-#EXTINF:-1 tvg-id="Combined_M3U_971_aHR0cHM6" tvg-name="WWE" tvg-logo="https://i.ibb.co.com/fV8CWk3v/WWE-Network-logo.jpg" group-title="Sports",WWE
-https://ts-tv-2.pages.dev/api/channel/darktv_325/live.m3u8
 
 #EXTINF:-1 tvg-id="Combined_M3U_972_aHR0cDov" tvg-name="WWE" tvg-logo="https://i.ibb.co.com/fV8CWk3v/WWE-Network-logo.jpg" group-title="Sports",WWE
 http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54904
@@ -3755,14 +3761,11 @@ https://tvsen6.aynaott.com/foxbusinesszdh/index.m3u8
 #EXTINF:-1 tvg-id="Example_M3U_5_85_aHR0cHM6" tvg-name="Fox News" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_8d6efb719d7295f50d5cbb49e3a11a0f_playmist_fox_news400x400.jpg" group-title="News",Fox News
 https://tvsen6.aynaott.com/foxnewszsderh/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_5_87_aHR0cHM6" tvg-name="News 1 India" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_292f3cc412bf05a14544657749e4a0be_playmist_news_1_india_400x400.jpg" group-title="News",News 1 India
-https://tvsen6.aynaott.com/TaVfw58T/index.m3u8
+#EXTINF:-1 tvg-id="Example_M3U_5_91_aHR0cHM6" tvg-name="Republic TV Bharat" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c126a1f2ceda33dad15b71f1d3210b44_playmist_republic_tv_bharat_400x400.jpg" group-title="News",Republic TV Bharat
+https://tvsen6.aynaott.com/faGd3tuq/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_5_92_aHR0cHM6" tvg-name="Sadhna Prime News" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_ad482966b8ccc41fc9bd98dd9382ff0d_playmist_sadhna_prime_news_400x400.jpg" group-title="News",Sadhna Prime News
 https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8
-
-#EXTINF:-1 tvg-id="Example_M3U_5_97_aHR0cHM6" tvg-name="Khushboo" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1544964341f4ed337430057b9634b1ad_playmist_khushboo_400x400.jpg" group-title="Movies",Khushboo
-https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_5_101_aHR0cHM6" tvg-name="MTV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_79fbc39a1e2b6627305b440da7c524d7_playmist_mtv_400x400.jpg" group-title="Music",MTV
 https://tvsen6.aynaott.com/mtv/index.m3u8
